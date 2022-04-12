@@ -1,0 +1,1 @@
+We agreed to have created date as start date for a challenge on MVP.
